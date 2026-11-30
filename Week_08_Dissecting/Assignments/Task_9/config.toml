@@ -1,0 +1,15 @@
+model = "gpt-6.1-sol"
+model_reasoning_effort = "medium"
+model_verbosity = "low"
+[windows]
+sandbox = "unelevated"
+
+[projects.'c:\users\...\ai4se_labs_2026']
+trust_level = "trusted"
+
+[projects.'\\?\unc\wsl.localhost\ubuntu\home\...']
+trust_level = "trusted"
+
+[mcp_servers.week08-task7]
+command = 'C:\Users\...\AI4SE_Labs_2026\Week_08_Dissecting\Assignments\Task_7\.venv\Scripts\python.exe'
+args = ['C:\Users\...\AI4SE_Labs_2026\Week_08_Dissecting\Assignments\Task_7\server.py']

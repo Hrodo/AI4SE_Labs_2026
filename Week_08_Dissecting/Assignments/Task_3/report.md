@@ -1,0 +1,1 @@
+I generated the AGENTS.md file with the /init command in codex.
