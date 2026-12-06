@@ -45,3 +45,19 @@
 | OS7. Consistency across requirements - consistent language and vocabulary, no semantically contradictive/conflicting requirements | Yes | 0.33 | |
 | OS8. Completeness - Make sure not to ignore requirements from the input documents | Yes | 0.33 | |
 | OS9. Blacklist - if an identified requirement is discarded because it is confiting, or nonsensical, it should also be recorded in separate section with explanation why it was discarded | Yes | 0.33 | |
+
+# Week 05 Designing
+- Awarded: 2.5b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 1.5b
+- Commentary: the architectures are discussed at impressive detail; moreso during the follow-ups; I endorse the subtle detail that LLM RECOMMENDS one architecture rather than DECIDING
+
+## Task 2
+- Awarded: 1b
+- Commentary: the ADR is overall very nice, but I had a lot of trouble finding the decision and its rationale - the table kinda hides them - they deserve a separate section in early parts of the document; I appreciate the diagram with concrete components proposal and the subtle detail of highlighting the architecture's status as Proposed
+
+## Task 3
+- Awarded: 0b
+- Commentary: nothing submitted; submitting passable submission without a skill in assignment focused on skills nicely reveals flaws in the assignment's design; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
