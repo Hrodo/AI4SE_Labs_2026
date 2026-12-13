@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 0b
 - Commentary: nothing submitted; submitting passable submission without a skill in assignment focused on skills nicely reveals flaws in the assignment's design; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 5.25b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI commands are the most reasonable option here, so nice; nice that you took extra steps with validation and cleanup of the repo
+
+## Task 2
+- Awarded: 1b
+- Commentary: AST-based splitting with fallback to line-based splitting with overlap is exactly the kind of thing we'd want to see here; tests are a nice touch; good that you prune build artifacts, git history and such, but you should include also non-code files - they may provide extra context
+
+## Task 3
+- Awarded: 1.25b
+- Commentary: TF-IDF is okay choice, an embedding model (even a small non-code one) would have been more interesting; using database for storage is a nice idea, but a vector database would have been more fitting for this task
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine for vector similarity is the default, but usually also the best, so nice; good that you also validate retrieval results
+
+## Task 5
+- Awarded: 1b
+- Commentary: nice that your setup worked for most cases; good catch about the code-text contradiction
+
+## Bonus 1
+- Awarded: 1b
+- Commentary: great remark about deterministic dependency retrieval with RAG as an addition; same for dynamic retrieved context size
