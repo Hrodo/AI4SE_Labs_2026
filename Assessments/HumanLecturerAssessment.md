@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 1b
 - Commentary: great remark about deterministic dependency retrieval with RAG as an addition; same for dynamic retrieved context size
+
+# Week 08 Dissecting
+- Awarded: 6b out of 5b
+- Commentary: task 2 - did you also try invoking it?; task 7 - in best case, the agent will do so even without an explicit instruction; task 10 - quite cool, especially the accessibility of running local models and that you build your own skills - do you also utilize subagents and orchestration? also regarding the skills - the same way you store action plan as .md (good habit!), do you also try to condense long (successful) sessions as skills afterwards?
+
+## Task 1 - System prompt
+- Awarded: 0.5b
+
+## Task 2 - Slash command
+- Awarded: 0.5b
+
+## Task 3 - AGENTS.md
+- Awarded: 0.5b
+
+## Task 4 - Profile / mode
+- Awarded: 0.5b
+
+## Task 5 - Skill
+- Awarded: 0.5b
+
+## Task 6 - Subagents
+- Awarded: 0.5b
+
+## Task 7 - MCP tools
+- Awarded: 0.5b
+
+## Task 8 - Rules
+- Awarded: 0.5b
+
+## Task 9 - Stored configuration
+- Awarded: 1b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 1b
